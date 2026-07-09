@@ -1,11 +1,6 @@
 # ==============================================================================================================
 # Proyecto Final: Estacionamiento Automatizado
 #
-# Equipo 6: - Del Toro Ortíz Juan Pablo Yasbeth
-#           - Flores Simbrón Saúl
-#           - Robles Chávez Uri
-#           - Serrano Cuevas Ingrid Jazmín
-#
 # Descripción: Representar un sistema de estacionamiento automatizado utilizando sensores, servomotores y métodos
 #              de interrupciones y comunicación inalámbrica asíncrona.
 #
